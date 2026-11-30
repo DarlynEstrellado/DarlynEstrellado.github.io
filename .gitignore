@@ -1,0 +1,8 @@
+# Keep full unpublished research manuscripts private on local PC
+# (Only Cover Page PNG previews in assets/previews/ are published)
+assets/research/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini

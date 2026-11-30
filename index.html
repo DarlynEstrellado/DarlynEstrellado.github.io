@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="noir-blush">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darlyn M. Estrellado — Creative Portfolio</title>
+  <meta name="description" content="Creative portfolio of Darlyn M. Estrellado — Programming in Java, Python & PHP, UI Designing, and Research Documentation." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Darlyn M. Estrellado Home">
+        <span class="brand-monogram brand-avatar">
+          <img src="assets/profile-avatar.jpg" alt="Darlyn M. Estrellado" />
+        </span>
+        <span class="brand-text">
+          <strong>Darlyn M. Estrellado</strong>
+          <small>St. Anthony's College</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#systems" class="nav-link">Systems</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#studio" class="nav-link">Studio</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#documents" class="nav-link">Resume</a>
+        <a href="#connect" class="nav-link">Connect</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="palette-toggle" id="paletteToggle" aria-label="Switch color palette" title="Switch between Noir Blush (#0D0D0D) and Velvet Plum (#2B0D1E)">
+          <span class="palette-dots" aria-hidden="true">
+            <span class="dot dot-primary"></span>
+            <span class="dot dot-accent"></span>
+          </span>
+          <span class="palette-name mono" id="paletteLabel">Noir Blush</span>
+        </button>
+
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-links">
+        <a href="#about">01 · About</a>
+        <a href="#systems">02 · System Projects</a>
+        <a href="#research">03 · Research Docs</a>
+        <a href="#skills">04 · Skills</a>
+        <a href="#studio">05 · Craft Studio</a>
+        <a href="#education">06 · School &amp; Experience</a>
+        <a href="#documents">07 · Resume &amp; Letter</a>
+        <a href="#connect">08 · Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top">
+      <canvas id="starlightCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Creative Developer · Designer · Research Documenter</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="eyebrow mono">HELLO, I AM</span>
+            <span class="display-name">Darlyn M. <em>Estrellado</em></span>
+          </h1>
+
+          <p class="hero-lead">
+            A dedicated student at <strong>St. Anthony's College</strong> combining foundational programming in <strong>Java</strong>, <strong>Python</strong>, and <strong>PHP</strong> with thoughtful interface <strong>designing</strong> and clear, structured <strong>research documentation</strong>.
+          </p>
+
+          <div class="hero-skill-pills" aria-label="Core skills">
+            <span class="skill-chip">Java</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">PHP</span>
+            <span class="skill-chip">UI &amp; Creative Design</span>
+            <span class="skill-chip">Research Documentation</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#systems" class="btn btn-primary">
+              <span>Explore My Systems</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#documents" class="btn btn-outline">
+              <span>Resume &amp; Letter</span>
+            </a>
+            <a href="#connect" class="btn btn-ghost">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <a href="https://github.com/DarlynEstrellado" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.facebook.com/hirokyota" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3Z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="https://www.instagram.com/haru_hwan/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Email via Gmail">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Cutout Portrait Stage -->
+        <div class="hero-portrait-wrap">
+          <div class="portrait-frame">
+            <span class="frame-corner tl" aria-hidden="true"></span>
+            <span class="frame-corner tr" aria-hidden="true"></span>
+            <span class="frame-corner bl" aria-hidden="true"></span>
+            <span class="frame-corner br" aria-hidden="true"></span>
+
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <img
+              src="assets/portrait-hero.jpg"
+              alt="Studio portrait of Darlyn M. Estrellado with background removed"
+              class="hero-portrait-img"
+              id="heroPortraitImg"
+            />
+
+            <div class="portrait-floating-card">
+              <span class="mono card-tag">CURRENTLY BUILDING</span>
+              <strong>Sumakwelan &amp; AIRIS</strong>
+              <span class="card-sub">St. Anthony's College</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="section-eyebrow mono">01 / ABOUT ME</span>
+          <h2 class="section-title">Where clean logic meets <em>creative design</em> and careful documentation.</h2>
+        </div>
+
+        <div class="about-body">
+          <p>
+            Hi! I'm <strong>Darlyn M. Estrellado</strong>. I love turning ideas into meaningful digital systems — whether I'm building a cultural heritage portal like <strong>Sumakwelan</strong>, crafting an institutional research platform like <strong>AIRIS</strong>, or writing thorough documentation that makes complex projects easy to understand.
+          </p>
+          <p>
+            My strengths sit at the intersection of <strong>basic programming</strong> (Java, Python, and PHP), <strong>visual &amp; UI designing</strong>, and <strong>research documentation</strong>. I enjoy paying attention to both aesthetics and structure so every project feels welcoming, organized, and purposeful.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-box">
+              <strong>4</strong>
+              <span>Research Documentations Authored</span>
+            </div>
+            <div class="stat-box">
+              <strong>2</strong>
+              <span>Featured System Builds (Sumakwelan &amp; AIRIS)</span>
+            </div>
+            <div class="stat-box">
+              <strong>100%</strong>
+              <span>Attention to Design &amp; Documentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYSTEM PROJECTS SECTION (CARDS) -->
+    <section class="section section-tinted" id="systems">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">02 / SYSTEM PROJECTS</span>
+            <h2 class="section-title">Featured Systems</h2>
+            <p class="section-subtitle">Showcased as interactive system cards while in local development. Click either card to view the full screenshot preview and system documentation summary.</p>
+          </div>
+          <span class="status-chip mono">LOCAL BUILDS · PREVIEW CARDS</span>
+        </div>
+
+        <div class="systems-grid">
+          <!-- SYSTEM CARD 1: SUMAKWELAN -->
+          <article class="system-card" tabindex="0" role="button" data-system="sumakwelan" aria-label="Open Sumakwelan system card details">
+            <div class="system-media">
+              <img src="assets/sumakwelan.jpg" alt="Sumakwelan Festival web system interface preview" loading="lazy" />
+              <div class="system-media-overlay">
+                <span class="system-status-pill mono">Card Preview · Not Yet Deployed</span>
+                <span class="system-zoom-pill mono">View Full Preview ↗</span>
+              </div>
+            </div>
+
+            <div class="system-content">
+              <div class="system-head">
+                <div>
+                  <span class="mono system-kicker">CULTURAL &amp; TOURISM WEB SYSTEM</span>
+                  <h3 class="system-title">Sumakwelan</h3>
+                </div>
+                <span class="system-num mono">01</span>
+              </div>
+
+              <p class="system-desc">
+                A vibrant festival and tourism web system dedicated to <strong>The Sumakwelan Festival</strong> of Hamtic, Antique — honoring Datu Sumakwel and the Ten Bornean Datus on Malandog Beach with cultural history, tourism guides, gallery highlights, and a live event countdown.
+              </p>
+
+              <div class="system-highlights">
+                <span>Festival Countdown Widget</span>
+                <span>History &amp; Tourism Pages</span>
+                <span>Responsive Editorial Layout</span>
+              </div>
+
+              <div class="system-footer">
+                <div class="tag-row">
+                  <span class="tag">Web Design</span>
+                  <span class="tag">PHP</span>
+                  <span class="tag">HTML &amp; CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <span class="inspect-link mono">Inspect Card →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- SYSTEM CARD 2: AIRIS -->
+          <article class="system-card" tabindex="0" role="button" data-system="airis" aria-label="Open AIRIS system card details">
+            <div class="system-media">
+              <img src="assets/airis.jpg" alt="AIRIS AI-Powered Institutional Research Repository login portal preview" loading="lazy" />
+              <div class="system-media-overlay">
+                <span class="system-status-pill mono">Card Preview · Not Yet Deployed</span>
+                <span class="system-zoom-pill mono">View Full Preview ↗</span>
+              </div>
+            </div>
+
+            <div class="system-content">
+              <div class="system-head">
+                <div>
+                  <span class="mono system-kicker">INSTITUTIONAL RESEARCH SYSTEM</span>
+                  <h3 class="system-title">AIRIS</h3>
+                </div>
+                <span class="system-num mono">02</span>
+              </div>
+
+              <p class="system-desc">
+                <strong>AI-Powered Institutional Research Repository</strong> — a centralized academic archive designed to store, categorize, and retrieve student and faculty research papers through an intuitive glassmorphic login portal and dedicated Admin Portal.
+              </p>
+
+              <div class="system-highlights">
+                <span>Researcher &amp; Admin Portals</span>
+                <span>AI-Assisted Paper Discovery</span>
+                <span>Structured Research Archiving</span>
+              </div>
+
+              <div class="system-footer">
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">PHP</span>
+                  <span class="tag">UI Designing</span>
+                  <span class="tag">Research Docs</span>
+                </div>
+                <span class="inspect-link mono">Inspect Card →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH DOCUMENTATIONS (COVER PAGES ONLY) -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">03 / RESEARCH DOCUMENTATIONS</span>
+            <h2 class="section-title">Academic &amp; System Manuscripts</h2>
+            <p class="section-subtitle">Selected BSIT research and software requirements documentations from St. Anthony's College — displayed using <strong>cover pages only</strong>. Click any paper to inspect its cover page up close.</p>
+          </div>
+          <span class="status-chip mono">COVER PAGE PREVIEW ONLY</span>
+        </div>
+
+        <div class="research-grid">
+          <!-- Research 1: CAPSTONE (Real PDF Page 1 Cover) -->
+          <article
+            class="research-card"
+            tabindex="0"
+            role="button"
+            data-research-img="assets/previews/capstone-cover.png"
+            data-research-title="Capstone Project — AI-Enabled Institutional Research Repository (AIRIS)"
+            aria-label="View cover page: Development of an AI-Enabled Institutional Research Repository"
+          >
+            <div class="research-cover-stage">
+              <span class="cover-only-pill mono">COVER PAGE</span>
+              <img class="research-cover-img" src="assets/previews/capstone-cover.png" alt="Cover page of Capstone Project" loading="lazy" />
+            </div>
+            <div class="research-body">
+              <span class="mono research-course">CAPSTONE PROJECT · NOV 2026</span>
+              <h3 class="research-title">AI-Enabled Institutional Research Repository (AIRIS)</h3>
+              <p class="research-meta">St. Anthony's College · BSIT Capstone Documentation</p>
+              <div class="research-footer">
+                <span class="tag">Capstone</span>
+                <span class="inspect-link mono">View Cover →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Research 2: CC 106 (Real PDF Page 1 Cover) -->
+          <article
+            class="research-card"
+            tabindex="0"
+            role="button"
+            data-research-img="assets/previews/cc106-cover.png"
+            data-research-title="CC 106 — AgripalAI: Mobile Application for Palay Disease Detection"
+            aria-label="View cover page: AgripalAI System Project Proposal"
+          >
+            <div class="research-cover-stage">
+              <span class="cover-only-pill mono">COVER PAGE</span>
+              <img class="research-cover-img" src="assets/previews/cc106-cover.png" alt="Cover page of CC 106 AgripalAI" loading="lazy" />
+            </div>
+            <div class="research-body">
+              <span class="mono research-course">CC 106 · MAY 2026</span>
+              <h3 class="research-title">AgripalAI: Palay Disease Detection &amp; Farmer Support</h3>
+              <p class="research-meta">Application Development &amp; Emerging Technologies · SRD</p>
+              <div class="research-footer">
+                <span class="tag">Project Proposal</span>
+                <span class="inspect-link mono">View Cover →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Research 3: IM (Formatted Cover Sheet — PDF starts on Chapter 1) -->
+          <article
+            class="research-card"
+            tabindex="0"
+            role="button"
+            data-research-sheet="im"
+            data-research-title="IM — Appointment Scheduling &amp; Patient Record Management System"
+            aria-label="View cover page: Web-Based Appointment Scheduling and Patient Record Management System"
+          >
+            <div class="research-cover-stage">
+              <span class="cover-only-pill mono">COVER PAGE</span>
+              <div class="paper-cover-sheet" aria-hidden="true">
+                <div class="paper-cover-top">
+                  <strong>St. Anthony's College</strong>
+                  <span>Information Technology Department</span>
+                  <span>San Jose, Antique</span>
+                </div>
+                <div class="paper-cover-title">
+                  A Web-Based Appointment Scheduling and Patient Record Management System for San Angel Health Units in San Jose, Antique
+                </div>
+                <div class="paper-cover-sub">
+                  Software Requirements Document<br />
+                  Information Management (IM)
+                </div>
+                <div class="paper-cover-bottom">
+                  <span>Estrellado, Darlyn M.</span>
+                  <span>April 2026</span>
+                </div>
+              </div>
+            </div>
+            <div class="research-body">
+              <span class="mono research-course">INFORMATION MANAGEMENT · APR 2026</span>
+              <h3 class="research-title">San Angel Health Units Scheduling &amp; Patient Records</h3>
+              <p class="research-meta">St. Anthony's College · Software Requirements Document</p>
+              <div class="research-footer">
+                <span class="tag">IM · SRD</span>
+                <span class="inspect-link mono">View Cover →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Research 4: SIA 102 (Formatted Cover Sheet — PDF starts on Chapter 1) -->
+          <article
+            class="research-card"
+            tabindex="0"
+            role="button"
+            data-research-sheet="sia102"
+            data-research-title="SIA 102 — AICS Beneficiary Profiling &amp; Guarantee Letter Management System"
+            aria-label="View cover page: Web-Based AICS Beneficiary Profiling and Guarantee Letter Management System"
+          >
+            <div class="research-cover-stage">
+              <span class="cover-only-pill mono">COVER PAGE</span>
+              <div class="paper-cover-sheet" aria-hidden="true">
+                <div class="paper-cover-top">
+                  <strong>St. Anthony's College</strong>
+                  <span>Information Technology Department</span>
+                  <span>San Jose, Antique</span>
+                </div>
+                <div class="paper-cover-title">
+                  A Web-Based AICS Beneficiary Profiling and Guarantee Letter Management System for the Province of Antique
+                </div>
+                <div class="paper-cover-sub">
+                  Software Requirements Document<br />
+                  Systems Integration &amp; Architecture (SIA 102)
+                </div>
+                <div class="paper-cover-bottom">
+                  <span>Estrellado, Darlyn M.</span>
+                  <span>April 2026</span>
+                </div>
+              </div>
+            </div>
+            <div class="research-body">
+              <span class="mono research-course">SIA 102 · APR 2026</span>
+              <h3 class="research-title">AICS Beneficiary Profiling &amp; Guarantee Letter System</h3>
+              <p class="research-meta">Systems Integration &amp; Architecture · Province of Antique</p>
+              <div class="research-footer">
+                <span class="tag">SIA 102 · SRD</span>
+                <span class="inspect-link mono">View Cover →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">04 / CORE CAPABILITIES</span>
+            <h2 class="section-title">Skills &amp; Disciplines</h2>
+            <p class="section-subtitle">Focused on clean foundational coding, thoughtful visual design, and well-organized academic &amp; system documentation.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="mono skill-index">01 · PROGRAMMING</span>
+            <h3>Java Fundamentals</h3>
+            <p>Building structured object-oriented programs with classes, methods, arrays, control flow, and clean modular logic for academic projects.</p>
+            <div class="tag-row">
+              <span class="tag">OOP Basics</span>
+              <span class="tag">Classes &amp; Methods</span>
+              <span class="tag">Logic &amp; Algorithms</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="mono skill-index">02 · PROGRAMMING</span>
+            <h3>Python Scripting</h3>
+            <p>Writing readable, practical Python scripts for problem-solving, text &amp; research data handling, and prototyping smart features.</p>
+            <div class="tag-row">
+              <span class="tag">Python Basics</span>
+              <span class="tag">Data Handling</span>
+              <span class="tag">Prototyping</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="mono skill-index">03 · WEB &amp; DATABASE</span>
+            <h3>PHP, Web &amp; MySQL</h3>
+            <p>Building responsive web pages with HTML, CSS, Tailwind CSS, and Bootstrap alongside PHP server-side forms and basic MySQL / phpMyAdmin database management.</p>
+            <div class="tag-row">
+              <span class="tag">HTML &amp; CSS</span>
+              <span class="tag">Tailwind &amp; Bootstrap</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL &amp; phpMyAdmin</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="mono skill-index">04 · VISUAL CRAFT</span>
+            <h3>Designing &amp; UI Aesthetics</h3>
+            <p>Crafting cohesive color palettes, clean layouts, presentations, and user-friendly web interfaces with strong visual hierarchy and attention to detail.</p>
+            <div class="tag-row">
+              <span class="tag">Basic UI/Web Design</span>
+              <span class="tag">Color Theory</span>
+              <span class="tag">Typography</span>
+              <span class="tag">PowerPoint Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card skill-card-wide">
+            <span class="mono skill-index">05 · DOCUMENTATION &amp; PRODUCTIVITY</span>
+            <h3>Research Documentation &amp; Office Tools</h3>
+            <p>Organizing complete thesis and system documentation — from problem statements, RRL, and methodology to clean formatting across Microsoft Office, Google Workspace, and WPS Office.</p>
+            <div class="tag-row">
+              <span class="tag">Research Documentation</span>
+              <span class="tag">Microsoft Office</span>
+              <span class="tag">Google Workspace</span>
+              <span class="tag">WPS Office</span>
+              <span class="tag">Teamwork &amp; Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CRAFT STUDIO (TAILORED TO DARLYN'S SKILLS) -->
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">05 / INTERACTIVE CRAFT STUDIO</span>
+            <h2 class="section-title">Explore My Work Style</h2>
+            <p class="section-subtitle">Interactive previews built around my actual skills — code samples in Java, Python &amp; PHP, my custom color palette system, and my research documentation framework.</p>
+          </div>
+
+          <div class="studio-tabs" role="tablist" aria-label="Craft Studio Tabs">
+            <button type="button" class="studio-tab active" role="tab" aria-selected="true" data-tab="code" id="tab-code">Code Notebook</button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="palette" id="tab-palette">Design Palette</button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="docs" id="tab-docs">Research Docs</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: CODE NOTEBOOK -->
+        <div class="studio-panel active" id="panel-code" role="tabpanel" aria-labelledby="tab-code">
+          <div class="code-studio">
+            <div class="code-topbar">
+              <div class="lang-pills" role="tablist" aria-label="Choose language">
+                <button type="button" class="lang-btn active" data-lang="java">Java</button>
+                <button type="button" class="lang-btn" data-lang="python">Python</button>
+                <button type="button" class="lang-btn" data-lang="php">PHP</button>
+              </div>
+              <div class="code-actions">
+                <button type="button" class="mini-btn mono" id="copySnippetBtn">Copy Code</button>
+                <button type="button" class="mini-btn mini-btn-accent mono" id="runSnippetBtn">▶ Run Preview</button>
+              </div>
+            </div>
+
+            <div class="code-split">
+              <pre class="code-block mono" id="codeDisplay"></pre>
+              <div class="console-box">
+                <div class="console-head mono">
+                  <span>SIMULATED OUTPUT</span>
+                  <span id="codeFileLabel">ResearchRecord.java</span>
+                </div>
+                <pre class="console-output mono" id="codeOutput">Click "▶ Run Preview" to see sample output...</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: DESIGN PALETTE STUDIO -->
+        <div class="studio-panel" id="panel-palette" role="tabpanel" aria-labelledby="tab-palette" hidden>
+          <div class="palette-studio">
+            <div class="swatch-grid">
+              <button type="button" class="color-tile" data-hex="#0D0D0D" style="--tile:#0D0D0D; --tile-ink:#F7F5F7">
+                <span class="mono tile-role">PALETTE 01 · BASE</span>
+                <strong>Obsidian Noir</strong>
+                <span class="mono tile-hex">#0D0D0D</span>
+              </button>
+              <button type="button" class="color-tile" data-hex="#F7A6C1" style="--tile:#F7A6C1; --tile-ink:#0D0D0D">
+                <span class="mono tile-role">PALETTE 01 · ACCENT</span>
+                <strong>Sakura Blush</strong>
+                <span class="mono tile-hex">#F7A6C1</span>
+              </button>
+              <button type="button" class="color-tile" data-hex="#2B0D1E" style="--tile:#2B0D1E; --tile-ink:#F7F5F7">
+                <span class="mono tile-role">PALETTE 02 · BASE</span>
+                <strong>Velvet Plum</strong>
+                <span class="mono tile-hex">#2B0D1E</span>
+              </button>
+              <button type="button" class="color-tile" data-hex="#8A8FA3" style="--tile:#8A8FA3; --tile-ink:#0D0D0D">
+                <span class="mono tile-role">PALETTE 02 · NEUTRAL</span>
+                <strong>Editorial Slate</strong>
+                <span class="mono tile-hex">#8A8FA3</span>
+              </button>
+            </div>
+
+            <div class="palette-switcher-bar">
+              <div>
+                <h4>Try Both Portfolio Palettes Live</h4>
+                <p>Click any swatch above to copy its hex code, or switch the entire website theme between my two signature mood palettes.</p>
+              </div>
+              <div class="palette-btn-group">
+                <button type="button" class="btn btn-primary btn-sm" data-set-palette="noir-blush">Apply #0D0D0D + #F7A6C1</button>
+                <button type="button" class="btn btn-outline btn-sm" data-set-palette="velvet-plum">Apply #2B0D1E + #8A8FA3</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: RESEARCH DOCUMENTATION BLUEPRINT -->
+        <div class="studio-panel" id="panel-docs" role="tabpanel" aria-labelledby="tab-docs" hidden>
+          <div class="docs-blueprint">
+            <div class="docs-chapters" id="docsChapters" role="tablist" aria-label="Research Documentation Chapters">
+              <!-- Populated by app.js -->
+            </div>
+            <div class="docs-detail-card" id="docsDetailCard">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE -->
+    <section class="section section-tinted" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">06 / SCHOOL BACKGROUND &amp; EXPERIENCE</span>
+            <h2 class="section-title">Educational Journey</h2>
+            <p class="section-subtitle">The schools and experiences shaping my BSIT foundation in programming, design, and research documentation.</p>
+          </div>
+        </div>
+
+        <div class="edu-timeline">
+          <article class="edu-card">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-meta">
+              <span class="mono edu-level">COLLEGE · EXPECTED 2027</span>
+              <span class="edu-tag">BS Information Technology</span>
+            </div>
+            <div class="edu-body">
+              <h3>St. Anthony's College</h3>
+              <p>San Angel, San Jose, Antique — Fourth-year BSIT student developing foundations in Java, Python, PHP, web development, and database management while designing local systems (<strong>Sumakwelan</strong> &amp; <strong>AIRIS</strong>) and producing research documentation.</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-meta">
+              <span class="mono edu-level">EXPERIENCE · 2025</span>
+              <span class="edu-tag">Practical Exposure</span>
+            </div>
+            <div class="edu-body">
+              <h3>MacProd</h3>
+              <p>Gained hands-on collaborative experience contributing to project tasks, teamwork, time management, and practical workflow execution.</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-meta">
+              <span class="mono edu-level">HIGH SCHOOL · 2022</span>
+              <span class="edu-tag">Secondary Education</span>
+            </div>
+            <div class="edu-body">
+              <h3>Moscoso-Rios National High School</h3>
+              <p>Villavert - Jimenez, Hamtic, Antique — Strengthened analytical thinking, visual presentation, academic writing, and collaborative research skills.</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-meta">
+              <span class="mono edu-level">ELEMENTARY · 2017</span>
+              <span class="edu-tag">Elementary Education</span>
+            </div>
+            <div class="edu-body">
+              <h3>Moscoso-Rios Central School</h3>
+              <p>Villavert - Jimenez, Hamtic, Antique — Built early academic discipline, curiosity for learning, and a love for creative expression.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME & APPLICATION LETTER SECTION -->
+    <section class="section" id="documents">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono">07 / CREDENTIALS &amp; APPLICATION</span>
+            <h2 class="section-title">Resume &amp; Application Letter</h2>
+            <p class="section-subtitle">Read both documents directly inside the portfolio or open/download the original PDF files anytime.</p>
+          </div>
+
+          <div class="doc-tabs" role="tablist" aria-label="Choose Document">
+            <button type="button" class="doc-tab active" role="tab" aria-selected="true" data-doc-tab="resume" id="tab-resume">
+              Resume
+            </button>
+            <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="letter" id="tab-letter">
+              Application Letter
+            </button>
+          </div>
+        </div>
+
+        <!-- RESUME PANEL -->
+        <div class="doc-panel active" id="doc-panel-resume" role="tabpanel" aria-labelledby="tab-resume">
+          <div class="doc-sheet">
+            <div class="doc-toolbar">
+              <div class="doc-file-meta">
+                <span class="mono doc-badge">PDF · RESUME</span>
+                <span class="doc-filename mono">Darlyn-Estrellado-Resume.pdf</span>
+              </div>
+              <div class="doc-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-open-doc-img="assets/previews/resume-page1.png" data-doc-pdf="assets/Darlyn-Estrellado-Resume.pdf" data-pdf-title="Resume — Darlyn M. Estrellado, BSIT" data-pdf-filename="Darlyn-Estrellado-Resume.pdf">View PDF</button>
+                <a href="assets/Darlyn-Estrellado-Resume.pdf" download="Darlyn-Estrellado-Resume.pdf" class="btn btn-primary btn-sm">Download Resume ↓</a>
+              </div>
+            </div>
+
+            <div class="resume-body">
+              <header class="resume-header">
+                <div class="resume-identity">
+                  <img src="assets/profile-avatar.jpg" alt="Darlyn M. Estrellado portrait" class="resume-avatar" />
+                  <div>
+                    <h3 class="resume-name">Darlyn M. Estrellado, <span>BSIT</span></h3>
+                    <p class="resume-location">Villavert - Jimenez, Hamtic, Antique</p>
+                    <div class="resume-contact-row mono">
+                      <span>0961 945 9928</span>
+                      <span aria-hidden="true">·</span>
+                      <a href="mailto:estrelladodarlyn@sac.edu.ph">estrelladodarlyn@sac.edu.ph</a>
+                    </div>
+                  </div>
+                </div>
+                <span class="mono resume-status-tag">SEEKING INTERNSHIP</span>
+              </header>
+
+              <div class="resume-block">
+                <h4 class="mono resume-label">OBJECTIVES</h4>
+                <p>
+                  Motivated Bachelor of Science in Information Technology student seeking an internship opportunity to apply and enhance my technical skills and knowledge. Eager to gain practical experience, learn new technologies, and contribute positively to the organization while developing my professional skills.
+                </p>
+              </div>
+
+              <div class="resume-columns">
+                <div class="resume-col">
+                  <div class="resume-block">
+                    <h4 class="mono resume-label">EDUCATION</h4>
+                    <ul class="resume-list">
+                      <li>
+                        <strong>BS Information Technology</strong> — St. Anthony's College, San Angel, San Jose, Antique
+                        <span class="mono resume-sub">Expected Graduation: 2027</span>
+                      </li>
+                      <li>
+                        <strong>Secondary Education (2022)</strong> — Moscoso-Rios National High School
+                        <span class="mono resume-sub">Villavert - Jimenez, Hamtic, Antique</span>
+                      </li>
+                      <li>
+                        <strong>Elementary Education (2017)</strong> — Moscoso-Rios Central School
+                        <span class="mono resume-sub">Villavert - Jimenez, Hamtic, Antique</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="resume-block">
+                    <h4 class="mono resume-label">EXPERIENCE</h4>
+                    <ul class="resume-list">
+                      <li>
+                        <strong>MacProd</strong>
+                        <span class="mono resume-sub">2025</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="resume-col">
+                  <div class="resume-block">
+                    <h4 class="mono resume-label">SKILLS</h4>
+                    <ul class="resume-bullets">
+                      <li>Basic Web Development (HTML, CSS, Tailwind CSS, Bootstrap)</li>
+                      <li>Basic Programming (Java, Python, PHP)</li>
+                      <li>Basic Database Management (MySQL and phpMyAdmin)</li>
+                      <li>Microsoft Office (Word, Excel, and PowerPoint)</li>
+                      <li>Google Workspace (Docs, Sheets, and Slides)</li>
+                      <li>Basic UI/Web Design &amp; Research Documentation</li>
+                      <li>Teamwork and Collaboration</li>
+                      <li>Adaptability and Willingness to Learn</li>
+                      <li>Time Management and Ability to Follow Instructions</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- APPLICATION LETTER PANEL -->
+        <div class="doc-panel" id="doc-panel-letter" role="tabpanel" aria-labelledby="tab-letter" hidden>
+          <div class="doc-sheet">
+            <div class="doc-toolbar">
+              <div class="doc-file-meta">
+                <span class="mono doc-badge">PDF · APPLICATION LETTER</span>
+                <span class="doc-filename mono">Darlyn-Estrellado-Application-Letter.pdf</span>
+              </div>
+              <div class="doc-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-open-doc-img="assets/previews/letter-page1.png" data-doc-pdf="assets/Darlyn-Estrellado-Application-Letter.pdf" data-pdf-title="Application Letter — Darlyn M. Estrellado, BSIT" data-pdf-filename="Darlyn-Estrellado-Application-Letter.pdf">View PDF</button>
+                <a href="assets/Darlyn-Estrellado-Application-Letter.pdf" download="Darlyn-Estrellado-Application-Letter.pdf" class="btn btn-primary btn-sm">Download Letter ↓</a>
+              </div>
+            </div>
+
+            <article class="letter-body">
+              <div class="letter-sender">
+                <strong>DARLYN M. ESTRELLADO, BSIT</strong>
+                <span>Villavert - Jimenez, Hamtic, Antique</span>
+                <span class="mono">
+                  <a href="mailto:estrelladodarlyn@sac.edu.ph">estrelladodarlyn@sac.edu.ph</a> · (0961) 9459928
+                </span>
+              </div>
+
+              <p class="letter-date mono">September 7, 2026</p>
+
+              <div class="letter-recipient">
+                <strong>MARIECAR B. BALDEVIA, DM-BA, HRM</strong>
+                <span>Human Resources Officer</span>
+                <span>St. Anthony's College</span>
+                <span>San Angel, San Jose, Antique</span>
+              </div>
+
+              <p class="letter-salutation">Dear Ma'am Baldevia:</p>
+
+              <p>
+                I am writing to express my interest in the Internship Program at St. Anthony's College. I am currently a fourth-year Bachelor of Science in Information Technology student at St. Anthony's College, and I am eager to gain practical experience and further develop my skills in a professional environment.
+              </p>
+
+              <p>
+                Throughout my studies, I have developed a strong willingness to learn, attention to detail, adaptability, and the ability to work well with others. I have experience designing and creating presentations using Microsoft PowerPoint, as well as creating, editing, and formatting documents using Microsoft Word and WPS Office. I am also familiar with basic web development, programming, database management, and UI/web design. I am a responsible and hardworking individual who values teamwork, good communication, and completing assigned tasks properly and on time.
+              </p>
+
+              <p>
+                I would be grateful for the opportunity to be part of the internship program at St. Anthony's College and to learn from experienced professionals. I am confident that my dedication, positive attitude, and willingness to learn will allow me to contribute positively to the organization while gaining valuable experience that will help me grow both personally and professionally. Thank you for considering my application.
+              </p>
+
+              <div class="letter-signoff">
+                <span>Sincerely,</span>
+                <strong class="letter-signature">DARLYN M. ESTRELLADO, BSIT</strong>
+                <span class="mono muted">Student Intern</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT & CONTACT SECTION -->
+    <section class="section section-tinted" id="connect">
+      <div class="container connect-grid">
+        <div>
+          <span class="section-eyebrow mono">08 / CONNECT WITH ME</span>
+          <h2 class="section-title">Let's collaborate, design, or talk <em>systems &amp; research</em>.</h2>
+          <p class="connect-copy">
+            Feel free to reach out for internship opportunities, creative web design, programming collaborations, or research documentation.
+          </p>
+
+          <div class="social-cards-grid">
+            <a href="mailto:estrelladodarlyn@sac.edu.ph" class="social-card">
+              <span class="mono social-label">SCHOOL EMAIL</span>
+              <strong>estrelladodarlyn@sac.edu.ph</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="tel:+639619459928" class="social-card">
+              <span class="mono social-label">MOBILE</span>
+              <strong>(0961) 945 9928</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/DarlynEstrellado" target="_blank" rel="noopener noreferrer" class="social-card">
+              <span class="mono social-label">GITHUB</span>
+              <strong>@DarlynEstrellado</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://www.facebook.com/hirokyota" target="_blank" rel="noopener noreferrer" class="social-card">
+              <span class="mono social-label">FACEBOOK</span>
+              <strong>facebook.com/hirokyota</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://www.instagram.com/haru_hwan/" target="_blank" rel="noopener noreferrer" class="social-card">
+              <span class="mono social-label">INSTAGRAM</span>
+              <strong>@haru_hwan</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener noreferrer" class="social-card">
+              <span class="mono social-label">GMAIL</span>
+              <strong>Open Gmail Inbox</strong>
+              <span class="social-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-card" id="contactForm" novalidate>
+          <h3>Send a Quick Note</h3>
+          <div class="field">
+            <label for="visitorName">Your Name</label>
+            <input type="text" id="visitorName" placeholder="e.g. Alex Santos" required />
+          </div>
+          <div class="field">
+            <label for="visitorEmail">Your Email</label>
+            <input type="email" id="visitorEmail" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="visitorTopic">Topic</label>
+            <select id="visitorTopic">
+              <option value="Design Collaboration">Design Collaboration</option>
+              <option value="System / Programming Project">System / Programming Project</option>
+              <option value="Research Documentation">Research Documentation</option>
+              <option value="Just Saying Hello">Just Saying Hello</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="visitorMsg">Message</label>
+            <textarea id="visitorMsg" rows="4" placeholder="Write your message for Darlyn..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message ✦</button>
+          <p class="form-status mono" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Darlyn M. Estrellado</strong>
+        <span class="mono muted">· St. Anthony's College</span>
+      </div>
+      <div class="footer-right mono">
+        <span>#0D0D0D · #F7A6C1 · #2B0D1E · #8A8FA3</span>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SYSTEM PROJECT MODAL LIGHTBOX -->
+  <div class="modal-backdrop" id="systemModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalSystemTitle">
+    <div class="modal-sheet">
+      <div class="modal-bar">
+        <span class="mono modal-eyebrow" id="modalSystemKicker">SYSTEM PREVIEW</span>
+        <button type="button" class="modal-close" id="closeSystemModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-image-frame">
+          <img id="modalSystemImg" src="" alt="" />
+        </div>
+        <div class="modal-info-grid">
+          <div>
+            <span class="system-status-pill mono" id="modalSystemStatus">Local System · Not Yet Deployed</span>
+            <h2 id="modalSystemTitle">System Name</h2>
+            <p id="modalSystemSummary"></p>
+            <h4 class="mono modal-list-title">KEY FEATURES &amp; CONTRIBUTIONS</h4>
+            <ul class="modal-bullets" id="modalSystemBullets"></ul>
+          </div>
+          <aside class="modal-meta-panel">
+            <div class="meta-block">
+              <span class="mono">PROJECT TYPE</span>
+              <strong id="modalSystemType"></strong>
+            </div>
+            <div class="meta-block">
+              <span class="mono">STATUS</span>
+              <strong>Local Build (Preview Card)</strong>
+            </div>
+            <div class="meta-block">
+              <span class="mono">SKILLS APPLIED</span>
+              <div class="tag-row" id="modalSystemTags"></div>
+            </div>
+            <a href="https://github.com/DarlynEstrellado" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Visit GitHub Profile ↗</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUILT-IN PDF VIEWER MODAL -->
+  <div class="modal-backdrop" id="pdfModal" hidden role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="modal-sheet pdf-modal-sheet">
+      <div class="modal-bar pdf-modal-bar">
+        <div class="pdf-title-wrap">
+          <span class="mono modal-eyebrow" id="pdfModalTitle">PDF DOCUMENT VIEWER</span>
+        </div>
+        <div class="pdf-controls">
+          <button type="button" class="pdf-ctrl-btn mono" id="pdfZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
+          <span class="mono pdf-zoom-label" id="pdfZoomLabel">100%</span>
+          <button type="button" class="pdf-ctrl-btn mono" id="pdfZoomIn" aria-label="Zoom in" title="Zoom in">+</button>
+          <span class="mono doc-badge" id="pdfCoverOnlyBadge" hidden>COVER PAGE ONLY</span>
+          <a href="#" download class="btn btn-primary btn-sm" id="pdfDownloadLink">Download ↓</a>
+          <button type="button" class="modal-close" id="closePdfModal" aria-label="Close PDF viewer">✕</button>
+        </div>
+      </div>
+
+      <div class="pdf-stage" id="pdfStage">
+        <p class="pdf-status mono" id="pdfStatus">Loading PDF document...</p>
+        <div class="pdf-pages" id="pdfPages"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
