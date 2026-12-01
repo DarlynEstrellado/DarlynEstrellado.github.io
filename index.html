@@ -38,7 +38,6 @@
         <a href="#systems" class="nav-link">Systems</a>
         <a href="#research" class="nav-link">Research</a>
         <a href="#skills" class="nav-link">Skills</a>
-        <a href="#studio" class="nav-link">Studio</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#documents" class="nav-link">Resume</a>
         <a href="#connect" class="nav-link">Connect</a>
@@ -66,10 +65,9 @@
         <a href="#systems">02 · System Projects</a>
         <a href="#research">03 · Research Docs</a>
         <a href="#skills">04 · Skills</a>
-        <a href="#studio">05 · Craft Studio</a>
-        <a href="#education">06 · School &amp; Experience</a>
-        <a href="#documents">07 · Resume &amp; Letter</a>
-        <a href="#connect">08 · Connect</a>
+        <a href="#education">05 · School &amp; Experience</a>
+        <a href="#documents">06 · Resume &amp; Letter</a>
+        <a href="#connect">07 · Connect</a>
       </div>
     </div>
   </header>
@@ -513,110 +511,12 @@
       </div>
     </section>
 
-    <!-- INTERACTIVE CRAFT STUDIO (TAILORED TO DARLYN'S SKILLS) -->
-    <section class="section" id="studio">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow mono">05 / INTERACTIVE CRAFT STUDIO</span>
-            <h2 class="section-title">Explore My Work Style</h2>
-            <p class="section-subtitle">Interactive previews built around my actual skills — code samples in Java, Python &amp; PHP, my custom color palette system, and my research documentation framework.</p>
-          </div>
-
-          <div class="studio-tabs" role="tablist" aria-label="Craft Studio Tabs">
-            <button type="button" class="studio-tab active" role="tab" aria-selected="true" data-tab="code" id="tab-code">Code Notebook</button>
-            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="palette" id="tab-palette">Design Palette</button>
-            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="docs" id="tab-docs">Research Docs</button>
-          </div>
-        </div>
-
-        <!-- TAB 1: CODE NOTEBOOK -->
-        <div class="studio-panel active" id="panel-code" role="tabpanel" aria-labelledby="tab-code">
-          <div class="code-studio">
-            <div class="code-topbar">
-              <div class="lang-pills" role="tablist" aria-label="Choose language">
-                <button type="button" class="lang-btn active" data-lang="java">Java</button>
-                <button type="button" class="lang-btn" data-lang="python">Python</button>
-                <button type="button" class="lang-btn" data-lang="php">PHP</button>
-              </div>
-              <div class="code-actions">
-                <button type="button" class="mini-btn mono" id="copySnippetBtn">Copy Code</button>
-                <button type="button" class="mini-btn mini-btn-accent mono" id="runSnippetBtn">▶ Run Preview</button>
-              </div>
-            </div>
-
-            <div class="code-split">
-              <pre class="code-block mono" id="codeDisplay"></pre>
-              <div class="console-box">
-                <div class="console-head mono">
-                  <span>SIMULATED OUTPUT</span>
-                  <span id="codeFileLabel">ResearchRecord.java</span>
-                </div>
-                <pre class="console-output mono" id="codeOutput">Click "▶ Run Preview" to see sample output...</pre>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 2: DESIGN PALETTE STUDIO -->
-        <div class="studio-panel" id="panel-palette" role="tabpanel" aria-labelledby="tab-palette" hidden>
-          <div class="palette-studio">
-            <div class="swatch-grid">
-              <button type="button" class="color-tile" data-hex="#0D0D0D" style="--tile:#0D0D0D; --tile-ink:#F7F5F7">
-                <span class="mono tile-role">PALETTE 01 · BASE</span>
-                <strong>Obsidian Noir</strong>
-                <span class="mono tile-hex">#0D0D0D</span>
-              </button>
-              <button type="button" class="color-tile" data-hex="#F7A6C1" style="--tile:#F7A6C1; --tile-ink:#0D0D0D">
-                <span class="mono tile-role">PALETTE 01 · ACCENT</span>
-                <strong>Sakura Blush</strong>
-                <span class="mono tile-hex">#F7A6C1</span>
-              </button>
-              <button type="button" class="color-tile" data-hex="#2B0D1E" style="--tile:#2B0D1E; --tile-ink:#F7F5F7">
-                <span class="mono tile-role">PALETTE 02 · BASE</span>
-                <strong>Velvet Plum</strong>
-                <span class="mono tile-hex">#2B0D1E</span>
-              </button>
-              <button type="button" class="color-tile" data-hex="#8A8FA3" style="--tile:#8A8FA3; --tile-ink:#0D0D0D">
-                <span class="mono tile-role">PALETTE 02 · NEUTRAL</span>
-                <strong>Editorial Slate</strong>
-                <span class="mono tile-hex">#8A8FA3</span>
-              </button>
-            </div>
-
-            <div class="palette-switcher-bar">
-              <div>
-                <h4>Try Both Portfolio Palettes Live</h4>
-                <p>Click any swatch above to copy its hex code, or switch the entire website theme between my two signature mood palettes.</p>
-              </div>
-              <div class="palette-btn-group">
-                <button type="button" class="btn btn-primary btn-sm" data-set-palette="noir-blush">Apply #0D0D0D + #F7A6C1</button>
-                <button type="button" class="btn btn-outline btn-sm" data-set-palette="velvet-plum">Apply #2B0D1E + #8A8FA3</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 3: RESEARCH DOCUMENTATION BLUEPRINT -->
-        <div class="studio-panel" id="panel-docs" role="tabpanel" aria-labelledby="tab-docs" hidden>
-          <div class="docs-blueprint">
-            <div class="docs-chapters" id="docsChapters" role="tablist" aria-label="Research Documentation Chapters">
-              <!-- Populated by app.js -->
-            </div>
-            <div class="docs-detail-card" id="docsDetailCard">
-              <!-- Populated by app.js -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- EDUCATION & EXPERIENCE -->
-    <section class="section section-tinted" id="education">
+    <section class="section" id="education">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow mono">06 / SCHOOL BACKGROUND &amp; EXPERIENCE</span>
+            <span class="section-eyebrow mono">05 / SCHOOL BACKGROUND &amp; EXPERIENCE</span>
             <h2 class="section-title">Educational Journey</h2>
             <p class="section-subtitle">The schools and experiences shaping my BSIT foundation in programming, design, and research documentation.</p>
           </div>
@@ -675,11 +575,11 @@
     </section>
 
     <!-- RESUME & APPLICATION LETTER SECTION -->
-    <section class="section" id="documents">
+    <section class="section section-tinted" id="documents">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow mono">07 / CREDENTIALS &amp; APPLICATION</span>
+            <span class="section-eyebrow mono">06 / CREDENTIALS &amp; APPLICATION</span>
             <h2 class="section-title">Resume &amp; Application Letter</h2>
             <p class="section-subtitle">Read both documents directly inside the portfolio or open/download the original PDF files anytime.</p>
           </div>
@@ -842,10 +742,10 @@
     </section>
 
     <!-- CONNECT & CONTACT SECTION -->
-    <section class="section section-tinted" id="connect">
+    <section class="section" id="connect">
       <div class="container connect-grid">
         <div>
-          <span class="section-eyebrow mono">08 / CONNECT WITH ME</span>
+          <span class="section-eyebrow mono">07 / CONNECT WITH ME</span>
           <h2 class="section-title">Let's collaborate, design, or talk <em>systems &amp; research</em>.</h2>
           <p class="connect-copy">
             Feel free to reach out for internship opportunities, creative web design, programming collaborations, or research documentation.

@@ -429,118 +429,6 @@ echo "Build: " . $festival["status"] . "\\n";
   }
 
   /* --------------------------------------------------------------------------
-     Interactive Craft Studio (Tabs, Code Notebook, Research Docs)
-     -------------------------------------------------------------------------- */
-  function initCraftStudio() {
-    // Tabs
-    const tabs = document.querySelectorAll(".studio-tab");
-    const panels = document.querySelectorAll(".studio-panel");
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const target = tab.getAttribute("data-tab");
-        tabs.forEach((t) => {
-          const on = t === tab;
-          t.classList.toggle("active", on);
-          t.setAttribute("aria-selected", String(on));
-        });
-        panels.forEach((p) => {
-          const on = p.id === `panel-${target}`;
-          p.hidden = !on;
-          p.classList.toggle("active", on);
-        });
-      });
-    });
-
-    // Code Notebook (Java / Python / PHP)
-    let activeLang = "java";
-    const codeDisplay = document.getElementById("codeDisplay");
-    const codeOutput = document.getElementById("codeOutput");
-    const fileLabel = document.getElementById("codeFileLabel");
-
-    function renderLang(lang) {
-      activeLang = lang;
-      const sample = CODE_SAMPLES[lang];
-      if (!sample) return;
-      codeDisplay.textContent = sample.code;
-      fileLabel.textContent = sample.file;
-      codeOutput.textContent = 'Click "▶ Run Preview" to see sample output...';
-      document.querySelectorAll(".lang-btn").forEach((btn) => {
-        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-      });
-    }
-
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.addEventListener("click", () => renderLang(btn.getAttribute("data-lang")));
-    });
-
-    let typeTimer = null;
-    document.getElementById("runSnippetBtn")?.addEventListener("click", () => {
-      const sample = CODE_SAMPLES[activeLang];
-      if (!sample || !codeOutput) return;
-      clearInterval(typeTimer);
-      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (reduced) {
-        codeOutput.textContent = sample.output;
-      } else {
-        codeOutput.textContent = "";
-        let idx = 0;
-        typeTimer = setInterval(() => {
-          idx += 3;
-          codeOutput.textContent = sample.output.slice(0, idx);
-          if (idx >= sample.output.length) {
-            codeOutput.textContent = sample.output;
-            clearInterval(typeTimer);
-          }
-        }, 14);
-      }
-      showToast(`Ran ${sample.file} preview`);
-    });
-
-    document.getElementById("copySnippetBtn")?.addEventListener("click", () => {
-      const sample = CODE_SAMPLES[activeLang];
-      if (sample) copyHex(sample.code);
-    });
-
-    renderLang("java");
-
-    // Research Documentation Chapters
-    const chaptersWrap = document.getElementById("docsChapters");
-    const detailCard = document.getElementById("docsDetailCard");
-
-    function renderDocChapter(idx) {
-      const ch = DOC_CHAPTERS[idx];
-      if (!ch || !chaptersWrap || !detailCard) return;
-
-      chaptersWrap.innerHTML = DOC_CHAPTERS.map(
-        (item, i) => `
-        <button type="button" class="doc-chapter-btn ${i === idx ? "active" : ""}" role="tab" aria-selected="${i === idx}" data-doc-idx="${i}">
-          <span class="mono">${item.num}</span>
-          <strong>${item.title}</strong>
-        </button>`
-      ).join("");
-
-      detailCard.innerHTML = `
-        <span class="mono section-eyebrow">${ch.num} · DOCUMENTATION STANDARD</span>
-        <h3>${ch.title}</h3>
-        <p>${ch.desc}</p>
-        <ul class="docs-checklist">
-          ${ch.items.map((it) => `<li>${it}</li>`).join("")}
-        </ul>
-      `;
-
-      detailCard.classList.remove("doc-swap");
-      void detailCard.offsetWidth;
-      detailCard.classList.add("doc-swap");
-
-      chaptersWrap.querySelectorAll(".doc-chapter-btn").forEach((btn) => {
-        btn.addEventListener("click", () => renderDocChapter(Number(btn.getAttribute("data-doc-idx"))));
-      });
-    }
-
-    renderDocChapter(0);
-  }
-
-  /* --------------------------------------------------------------------------
      Navigation, Scroll Progress & Contact Form
      -------------------------------------------------------------------------- */
   function initNavigationAndForm() {
@@ -924,7 +812,6 @@ echo "Build: " . $festival["status"] . "\\n";
     initPalette();
     initHeroCanvas();
     initSystemModals();
-    initCraftStudio();
     initDocumentTabs();
     initPdfModal();
     initNavigationAndForm();
